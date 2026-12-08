@@ -1,5 +1,11 @@
 # AI Champions Kit
 
+> **This kit has moved.** It now lives in
+> [`agentic-ways-of-working/champions`](https://github.com/nino-chavez/agentic-ways-of-working/tree/main/champions),
+> with this repository's history, and installs with `./install.sh --champions`. This repository
+> is archived. Its installer copied skills as flat files, which Claude Code does not load; the
+> new home installs each skill as a folder.
+
 A shared library of **Claude Code skills and subagents** for AI Champions — anyone
 driving AI adoption inside a team, function, or company. Copy what you need into any
 project, repo, or Claude Project and go.
